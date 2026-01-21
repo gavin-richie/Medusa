@@ -1,0 +1,14 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+../.idea/*.iml
+../.idea/*.xml
+MarsCodeWorkspaceAppSettings.xml
+./*.xml
+./*.iml
+./Medusa.iml
+./modules.xml
+./inspectionProfiles
+../*.xml

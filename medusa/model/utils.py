@@ -299,7 +299,7 @@ def generate_candidates(medusa_logits, logits, tree_indices, retrieve_indices, t
     tree_candidates_ext = torch.cat([tree_candidates, torch.zeros((1), dtype=torch.long, device=tree_candidates.device)], dim=0)
 
     # Retrieve the cartesian candidates using the retrieve indices.
-    cart_candidates = tree_candidates_ext[retrieve_indices]
+    cart_candidates = tree_candidates_ext[retrieve_indices]  # 根结点到叶子结点的tokens的组合 [42,5]
 
     # Unsqueeze the tree candidates for dimension consistency.
     tree_candidates = tree_candidates.unsqueeze(0)

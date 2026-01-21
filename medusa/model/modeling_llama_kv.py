@@ -857,12 +857,12 @@ class LlamaModel(LlamaPreTrainedModel):
         else:
             raise ValueError("You have to specify either input_ids or inputs_embeds")
 
-        seq_length_with_past = seq_length
+        seq_length_with_past = seq_length  # seq_length_with_past = 66(input_ids.shape[1])
         past_key_values_length = 0
 
         if past_key_values is not None:
             past_key_values_length = past_key_values[0][0].shape[2]  # [1,32,0,128].shape[2]=0
-            seq_length_with_past = seq_length_with_past + past_key_values_length  # 0+0=0
+            seq_length_with_past = seq_length_with_past + past_key_values_length  # 66+0=0
 
         if position_ids is None:
             device = input_ids.device if input_ids is not None else inputs_embeds.device
