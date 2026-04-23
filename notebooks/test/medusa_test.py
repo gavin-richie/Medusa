@@ -379,7 +379,8 @@ def main():
     # 配置
     gpu_id = "0"  # 使用的GPU ID
     # model_path = "/home/vision/work/codebase/paper-projects/axolotl-ctl/vicuna_7b_stage1"  # 模型路径
-    model_path = "FasterDecoding/medusa-vicuna-7b-v1.3"
+    model_path = "/home/vision/work/codebase/paper-projects/axolotl-ctl/vicuna_7b_qlora_stage_one"
+    # model_path = "FasterDecoding/medusa-vicuna-7b-v1.3"
     medusa_num_heads = 4  # Medusa头数量
     use_local_base_model = True  # 是否使用本地基础模型路径
 
